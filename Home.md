@@ -1,7 +1,7 @@
 ## Table of Contents
 
 #### Introduction
-[What is Xsibiht good for?](#background)
+[What is LD-CHASE good for?](#background)
 
 #### Tutorial
 [Stage 1: Sequence alignment](#seq_alignment) \
@@ -17,7 +17,7 @@
 [Generating IMPUTE2 reference panels from a VCF file](#"VCF2IMPUTE")
 [Dependencies](#"Dependencies")
 
-# What is Xsibiht good for? #
+# What is LD-CHASE good for? #
 <a name="background"/>
 
 Recombination between homologous chromosomes is a key source of human genetic diversity. The crossovers that mediate such genetic exchanges during meiosis are also important for ensuring the accuracy of chromosome segregation. In female meiosis, such crossovers are established early in fetal development and must be maintained for decades until meiosis resumes at ovulation. Understanding the landscape of meiotic recombination, its variation across individuals, and the processes by which it goes awry represent long-standing goals of human genetics.
