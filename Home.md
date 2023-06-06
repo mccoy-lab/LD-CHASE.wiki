@@ -99,7 +99,7 @@ Next, we create an index from the BAM file with the samtools index subcommand:
 
 # Stage 2: Construction of the reference panel #
 <a name="ref_panel"/>
-As described in our manuscript, Contrast-Crossovers overcomes the sparse nature of low-coverage data by using information about allele frequencies and haplotype structure as measured in a population reference panel. Here we demonstrate the construction of such a reference panel using data from the 1000 Genomes Project.
+As described in our manuscript, LD-CHASE overcomes the sparse nature of low-coverage data by using information about allele frequencies and haplotype structure as measured in a population reference panel. Here we demonstrate the construction of such a reference panel using data from the 1000 Genomes Project.
 
 ## Download VCF files from the 1000 Genome Project Phase 3 ##
 
@@ -120,11 +120,11 @@ Reference: [High coverage whole genome sequencing of the expanded 1000 Genomes P
 
 Create an IMPUTE2 sample file, as explained in this [section](#IMPUTE2). In order to generate such a list for the 1000 genome project phase 3 visit https://www.internationalgenome.org/data-portal/sample.
 
-**One important note**: the columns of SAMPLE file for population, group, and sex expected to be filled by the user. Contrast-Crossovers uses the values in the group column to differentiate between samples that are associated to distinct super-populations, and thus providing this information is required.
+**One important note**: the columns of SAMPLE file for population, group, and sex expected to be filled by the user. LD-CHASE uses the values in the group column to differentiate between samples that are associated to distinct super-populations, and thus providing this information is required.
 
 ## Generate a reference panel ##
 
-The script `MAKE_REF_PANEL.py` creates reference panels for Contrast-Crossovers, using phased genotypes in VCF files. A reference panel of Contrast-Crossovers follows the structure of the IMPUTE2 format and consist of three files: sample, legend and haplotypes. However,the reference panel is stored as binary files for efficient storage and retrieval.
+The script `MAKE_REF_PANEL.py` creates reference panels for LD-CHASE, using phased genotypes in VCF files. A reference panel of LD-CHASE follows the structure of the IMPUTE2 format and consist of three files: sample, legend and haplotypes. However,the reference panel is stored as binary files for efficient storage and retrieval.
 
 We run the script with the following arguments and flags:
 
@@ -216,7 +216,7 @@ aneuploidy landscapes.  When a few LLR files are given, a panel of plots would b
 # Simulating sequences of disomy and monosomy #
 <a name="simulate"/>
 
-To further demonstrate and evaluate Contrast-Crossovers and other methods, it can be useful to simulate disomies and monosomies with various ancestral makeup. This can be accomplished by drawing haplotypes from a reference panel such as the 1000 Genomes Project, and mixing them in defined proportions.
+To further demonstrate and evaluate LD-CHASE and other methods, it can be useful to simulate disomies and monosomies with various ancestral makeup. This can be accomplished by drawing haplotypes from a reference panel such as the 1000 Genomes Project, and mixing them in defined proportions.
 
 ## Creating mixtures of haploid sequences ##
 
